@@ -2,7 +2,8 @@
 
 Welcome to the Planet15 Linux Benchmarks.
 
-We were the benchmarks for the credibility of the kernel.
+
+We were the benchmarks for the credibility of the kernel. A number of Test ware tested with respect to several exemplary program.
 
 
 ## LTP (Linux Test Project)
@@ -42,6 +43,8 @@ Fail List
     [1451] unzip01
     [1452] gzip01
     [1466] rtc01
+
+If you want to see the full results, download [result file](https://drive.google.com/open?id=0B57mOLnB5TXtMEZhYi0xOV9oRVk)
 
 
 ## CyclicTest
