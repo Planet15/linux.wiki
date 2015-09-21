@@ -5,6 +5,10 @@ Welcome to the Planet15 Linux Benchmarks.
 
 We were the benchmarks for the credibility of the kernel. A number of Test ware tested with respect to several exemplary program.
 
+ - LTP (LInux Test Project)
+ - CyclicTest
+ - Stress_ng
+ 
 
 ## LTP (Linux Test Project)
 Test Summary (Pan reported some Tests FAIL)
