@@ -4,12 +4,20 @@ Welcome to the applying FireFly-RK3288 wiki!
 
  We test rt-test for community on firefly board for [Rk3288](http://en.t-firefly.com/en/firenow/firefly_rk3288). If you are interested in things like Realtime linux for RK3288, Please contact us.
 
- We provide a simple page divided into the user's guide and development guide 
+Before start What you need:
+ 
+ - Firefly RK3288 development board
+ - Image file 
+ - Host PC
+ - Good Micro USB OTG Cable
 
- - User Guide
- - Development Guide
+We provide multiple partition image, like kernel, boot, RFS. And we provide a simple page divided into the user's guide and development guide 
+
 
 # User Guide
+
+ This page describes how to flash the image file from the host to the Firefly board's eMMC flash memory and sdcard, via the Micro USB OTG cable. Please choose the right way according to image file type.
+
 
 - [Board Parameter](https://drive.google.com/open?id=0B57mOLnB5TXtMXdfcmpJRkhNb0E)
 - [Boot Loader](https://drive.google.com/open?id=0B57mOLnB5TXtT2V4UDhkMjctajA)
@@ -268,7 +276,7 @@ You can use BitBake to generate the tarball inside an existing Building Director
     $ bitbake core-image-minimal
 
 
-And you modify serial port for rk3288 on Rockchip. (file: etc/inittab)
+And you must be modified etc/inittab file for rk3288 serial port on Rockchip.
 
     - 1:2345:respawn:/sbin/getty 38400 tty1
     + S0:2345:respawn:/sbin/getty 115200 ttyS2 
