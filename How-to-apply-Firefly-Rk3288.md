@@ -112,12 +112,12 @@ Firefly-RK3288 use the following serial parameters:
     Parity check: none
     Flow control: none
 
-If you want more information, you will visit rk3288 wiki. (ref. http://wiki.t-firefly.com/index.php/Firefly-RK3288/Serial_debug/en)
+If you want more information, you will visit [Firefly RK3288 Serial Debug wiki](http://wiki.t-firefly.com/index.php/Firefly-RK3288/Serial_debug/en).
 
 
 ### 2.	Downloading and Building Boot-loader
 RK3288 has flexible boot modes. Under normal circumstance. Under hardware is damaged, Firefly-RK3288 development board will never become brick (brick means not able to boot or flash).
-If accident happens during upgrading firmware, bootloader is broken, making it impossible to upgrade again. The device can enter into MaskRoom mode as the last resort. (ref. http://wiki.t-firefly.com/index.php/Firefly-RK3288/Boot_mode/en)
+If accident happens during upgrading firmware, bootloader is broken, making it impossible to upgrade again. The device can enter into MaskRoom mode as the last resort. If you need more information, you visit [Firefly RK3288 wiki page]( http://wiki.t-firefly.com/index.php/Firefly-RK3288/Boot_mode/en).
 
 RK3288 use u-boot source code. Rockchip provides u-boot source code. 
 
@@ -259,7 +259,7 @@ Use the rkflashkit to upgrade the kernel
  
 **Building the rootfs**
 
- Rootfs is using yocto project. Yocto Project home page that describe in detail how to use the system. The basic Yocto Project can be used by following the instructions in the Yocto Project Quick Start found at https://www.yoctoproject.org/docs/current/yocto-project-qs/yocto-project-qs.html.
+ Rootfs is using yocto project. Yocto Project home page that describe in detail how to use the system. The basic Yocto Project can be used by following the instructions in the Yocto Project Quick Start found at [Yocto Project](https://www.yoctoproject.org/docs/current/yocto-project-qs/yocto-project-qs.html).
 
 Downloading the yocto project:
 
@@ -267,7 +267,7 @@ Downloading the yocto project:
     $ cd poky
 
 
-If you want the other project version, please refer to yocto site. (ref. https://www.yoctoproject.org/downloads)
+If you want the other project version, please refer to [Yocto Site](https://www.yoctoproject.org/downloads) 
 
 Setup settings value:
 
