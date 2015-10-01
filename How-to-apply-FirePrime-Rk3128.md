@@ -52,7 +52,7 @@ We have two choices with regard to open source tools:
 -	Rkflashtool:  https://github.com/Galland/rkflashtool_rk3066
 -	Rkflashkit:  https://github.com/linuxerwang/rkflashkit
 
- Both of them only support flashing partition images, not update.img. There is no need to install device driver. (ref. http://wiki.t-firefly.com/index.php/FirePrime/Flash_image/en)
+ Both of them only support flashing partition images, not update.img. There is no need to install device driver. If you need more details, you visit [FirePrime Flash Image Page](http://wiki.t-firefly.com/index.php/FirePrime/Flash_image/en).
 
 
 Download Linux_Upgrade_Tool, and install it to host filesystem. 
@@ -73,7 +73,7 @@ FirePrime-RK3128 use the following serial parameters:
     Parity check: none
     Flow control: none
 
-If you want more information, you will visit rk3128 wiki. (ref. http://wiki.t-firefly.com/index.php/FirePrime/Serial_debug/en)
+If you want more information, you will visit [FirePrime Serial Debug Page](http://wiki.t-firefly.com/index.php/FirePrime/Serial_debug/en).
 
 
 ### 2.	Downloading and Building Boot-loader
