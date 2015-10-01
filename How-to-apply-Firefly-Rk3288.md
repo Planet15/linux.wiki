@@ -34,6 +34,7 @@ We provide multiple partition image, like kernel, boot, RFS. And we provide a si
     sudo upgrade_tool di -p paramater   # flash parameter
     sudo upgrade_tool ul bootloader.bin # flash bootloader
 
+You need more details, please refer to the [Flash Image of Firefly](http://wiki.t-firefly.com/index.php/Firefly-RK3288/Flash_image/en)
 
 **RFS image Copy to target sdcard:**
 
