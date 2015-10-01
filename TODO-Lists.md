@@ -10,7 +10,6 @@
 ## Firefly-Rk3288
 
  - Add Simple working Guide.
- - Edit contents development Guide.
 
 
 ## FirePrime-Rk3128
