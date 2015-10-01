@@ -11,7 +11,10 @@ Welcome to the applying FireFly-RK3288 wiki!
 
 # User Guide
 
-- [Web Server](https://drive.google.com/file/d/0B57mOLnB5TXtdGVBS2RTcG9MRFk/view?usp=sharing)
+- [Board Parameter](https://drive.google.com/open?id=0B57mOLnB5TXtMXdfcmpJRkhNb0E)
+- [Boot Loader](https://drive.google.com/open?id=0B57mOLnB5TXtT2V4UDhkMjctajA)
+- [Kernel](https://drive.google.com/open?id=0B57mOLnB5TXtMEplcFE0OHFNZXM)
+- [Web Server RFS](https://drive.google.com/file/d/0B57mOLnB5TXtdGVBS2RTcG9MRFk/view?usp=sharing)
 
 
 # Development Guide
