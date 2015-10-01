@@ -1,6 +1,6 @@
 Welcome to the applying FirePrime-RK3128 wiki!
 
-We test rt-test for community on firefly board for Rk3128. If you are interested in things like Realtime linux for RK3288, Please contact us.
+We test rt-test for community on firefly board for Rk3128. If you are interested in things like Realtime linux for RK3128, Please contact us.
 
 Before start what you need:
 
