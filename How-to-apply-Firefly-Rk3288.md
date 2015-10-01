@@ -11,7 +11,8 @@ Before start what you need:
  - Host PC
  - Good Micro USB OTG Cable
 
- We provide multiple partition image, like kernel, boot, RFS. And we provide a simple page divided into the user's guide and development guide 
+
+We provide multiple partition image, like kernel, boot, RFS. And we provide a simple page divided into the user's guide and development guide 
 
 
 # User Guide
@@ -23,7 +24,7 @@ Before start what you need:
 - [Boot Loader](https://drive.google.com/open?id=0B57mOLnB5TXtT2V4UDhkMjctajA)
 - [Kernel](https://drive.google.com/open?id=0B57mOLnB5TXtMEplcFE0OHFNZXM)
 - RFS (rootfs)
-    - [Web Server RFS](https://drive.google.com/file/d/0B57mOLnB5TXtdGVBS2RTcG9MRFk/view?usp=sharing)
+    - [Web Server](https://drive.google.com/file/d/0B57mOLnB5TXtdGVBS2RTcG9MRFk/view?usp=sharing)
 
 
 **Flash partition images:**
