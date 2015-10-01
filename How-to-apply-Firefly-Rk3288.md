@@ -4,14 +4,14 @@ Welcome to the applying FireFly-RK3288 wiki!
 
  We test rt-test for community on firefly board for [Rk3288](http://en.t-firefly.com/en/firenow/firefly_rk3288). If you are interested in things like Realtime linux for RK3288, Please contact us.
 
-Before start What you need:
+Before start what you need:
  
  - Firefly RK3288 development board
  - Image file 
  - Host PC
  - Good Micro USB OTG Cable
 
-We provide multiple partition image, like kernel, boot, RFS. And we provide a simple page divided into the user's guide and development guide 
+ We provide multiple partition image, like kernel, boot, RFS. And we provide a simple page divided into the user's guide and development guide 
 
 
 # User Guide
@@ -22,7 +22,8 @@ We provide multiple partition image, like kernel, boot, RFS. And we provide a si
 - [Board Parameter](https://drive.google.com/open?id=0B57mOLnB5TXtMXdfcmpJRkhNb0E)
 - [Boot Loader](https://drive.google.com/open?id=0B57mOLnB5TXtT2V4UDhkMjctajA)
 - [Kernel](https://drive.google.com/open?id=0B57mOLnB5TXtMEplcFE0OHFNZXM)
-- [Web Server RFS](https://drive.google.com/file/d/0B57mOLnB5TXtdGVBS2RTcG9MRFk/view?usp=sharing)
+- RFS (rootfs)
+    - [Web Server RFS](https://drive.google.com/file/d/0B57mOLnB5TXtdGVBS2RTcG9MRFk/view?usp=sharing)
 
 
 **Flash partition images:**
@@ -34,7 +35,7 @@ We provide multiple partition image, like kernel, boot, RFS. And we provide a si
     sudo upgrade_tool ul bootloader.bin # flash bootloader
 
 
-**Copy to image on sdcard:**
+**RFS image Copy to target sdcard:**
 
 You can download RFS image and must be modified etc/inittab file for rk3288 serial port on Rockchip.
 
@@ -310,4 +311,3 @@ You use the rootfs on sdcard, copy to image. (sdcard located /dev/sdb1)
 
     $ mount /dev/sdb1 /mnt/sd
     $ cp –av <Project DIR>/build/tmp/work/beaglebone-poky-linux-gnueabi/core-image-minimal/1.0-r0/rootfs /mnt/sd
-
