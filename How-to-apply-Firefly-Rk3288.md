@@ -25,6 +25,30 @@ We provide multiple partition image, like kernel, boot, RFS. And we provide a si
 - [Web Server RFS](https://drive.google.com/file/d/0B57mOLnB5TXtdGVBS2RTcG9MRFk/view?usp=sharing)
 
 
+**Flash partition images:**
+
+
+    sudo upgrade_tool di -b boot.img
+    sudo upgrade_tool di -k kernel.img
+    sudo upgrade_tool di -p paramater   # flash parameter
+    sudo upgrade_tool ul bootloader.bin # flash bootloader
+
+
+**Copy to image on sdcard:**
+
+You can download RFS image and must be modified etc/inittab file for rk3288 serial port on Rockchip.
+
+
+    - 1:2345:respawn:/sbin/getty 38400 tty1
+    + S0:2345:respawn:/sbin/getty 115200 ttyS2 
+
+
+And you use the rootfs on sdcard, copy to image. (sdcard located /dev/sdb1)
+
+    $ mount /dev/sdb1 /mnt/sd
+    $ cp –av <Project DIR>/build/tmp/work/beaglebone-poky-linux-gnueabi/core-image-minimal/1.0-r0/rootfs /mnt/sd
+
+
 # Development Guide
 
 ## Downloading and Building 
@@ -282,7 +306,7 @@ And you must be modified etc/inittab file for rk3288 serial port on Rockchip.
     + S0:2345:respawn:/sbin/getty 115200 ttyS2 
 
 
-If you use the rootfs on sdcard, copy to image. (sdcard located /dev/sdb1)
+You use the rootfs on sdcard, copy to image. (sdcard located /dev/sdb1)
 
     $ mount /dev/sdb1 /mnt/sd
     $ cp –av <Project DIR>/build/tmp/work/beaglebone-poky-linux-gnueabi/core-image-minimal/1.0-r0/rootfs /mnt/sd
