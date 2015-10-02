@@ -23,7 +23,7 @@ We provide multiple partition image, like kernel, boot, RFS. And we provide a si
 - [Boot Loader](https://drive.google.com/open?id=0B57mOLnB5TXtT2V4UDhkMjctajA)
 - [Kernel](https://drive.google.com/open?id=0B57mOLnB5TXtMEplcFE0OHFNZXM)
 - RFS (Root File System)
-    - Core Minimal
+    - [Core Minimal](https://drive.google.com/open?id=0B57mOLnB5TXtZ3JCbGxQQTdXalU)
     - [Web Server](https://drive.google.com/file/d/0B57mOLnB5TXtdGVBS2RTcG9MRFk/view?usp=sharing)
 
 **Flash partition images:**
