@@ -12,6 +12,44 @@ Before start what you need:
 
 We provide multiple partition image, like kernel, boot, RFS. And we provide a simple page divided into the user's guide and development guide
 
+# User Guide
+
+ This page describes how to flash the image file from the host to the Firefly board's eMMC flash memory and sdcard, via the Micro USB OTG cable. Please choose the right way according to image file type.
+
+
+- Board Parameter
+- [Boot Loader](https://drive.google.com/open?id=0B57mOLnB5TXtbjFNSmlkY0QzOEk)
+- Kernel
+- RFS (Root File System)
+    - Core Minimal
+    - Web Server
+
+**Flash partition images:**
+
+
+    sudo upgrade_tool di -b boot.img
+    sudo upgrade_tool di -k kernel.img
+    sudo upgrade_tool di -p paramater   # flash parameter
+    sudo upgrade_tool ul bootloader.bin # flash bootloader
+
+You need more details, please refer to the [Flash Image of Firefly](http://wiki.t-firefly.com/index.php/FirePrime/Flash_image/en)
+
+**RFS image Copy to target sdcard:**
+
+You can download RFS image and must be modified etc/inittab file for rk3288 serial port on Rockchip.
+
+
+    - 1:2345:respawn:/sbin/getty 38400 tty1
+    + S0:2345:respawn:/sbin/getty 115200 ttyS2 
+
+
+And you use the rootfs on sdcard, copy to image. (sdcard located /dev/sdb1)
+
+    $ mount /dev/sdb1 /mnt/sd
+    $ cp –av <Project DIR>/build/tmp/work/beaglebone-poky-linux-gnueabi/core-image-minimal/1.0-r0/rootfs /mnt/sd
+
+
+
 # Development Guide
 
 ## Downloading and Building 
