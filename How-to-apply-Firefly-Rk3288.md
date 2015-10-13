@@ -19,12 +19,12 @@ We provide multiple partition image, like kernel, boot, RFS. And we provide a si
  This page describes how to flash the image file from the host to the Firefly board's eMMC flash memory and sdcard, via the Micro USB OTG cable. Please choose the right way according to image file type.
 
 
-- [Board Parameter](https://drive.google.com/open?id=0B57mOLnB5TXtMXdfcmpJRkhNb0E)
-- [Boot Loader](https://drive.google.com/open?id=0B57mOLnB5TXtT2V4UDhkMjctajA)
-- [Kernel](https://drive.google.com/open?id=0B57mOLnB5TXtMEplcFE0OHFNZXM)
+- [Board Parameter](https://drive.google.com/file/d/0B57mOLnB5TXtMXdfcmpJRkhNb0E/view?usp=sharing)
+- [Boot Loader](https://drive.google.com/file/d/0B57mOLnB5TXtT2V4UDhkMjctajA/view?usp=sharing)
+- [Kernel](https://drive.google.com/file/d/0B57mOLnB5TXtMEplcFE0OHFNZXM/view?usp=sharing)
 - RFS (Root File System)
-    - [Core Minimal](https://drive.google.com/open?id=0B57mOLnB5TXtZ3JCbGxQQTdXalU)
-    - [Web Server](https://drive.google.com/file/d/0B57mOLnB5TXtdGVBS2RTcG9MRFk/view?usp=sharing)
+    - [Core Minimal](https://drive.google.com/file/d/0B57mOLnB5TXtZ3JCbGxQQTdXalU/view?usp=sharing)
+    - [Web Server](https://drive.google.com/file/d/0B57mOLnB5TXtV3RfaXVpQkZMX00/view?usp=sharing)
 
 **Flash partition images:**
 
